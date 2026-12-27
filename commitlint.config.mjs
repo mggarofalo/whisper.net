@@ -23,6 +23,7 @@ export default {
         "tests",
         "hooks",
         "build",
+        "deps",
       ],
     ],
     // Not every commit needs a scope.
