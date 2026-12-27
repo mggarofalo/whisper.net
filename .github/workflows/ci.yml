@@ -41,6 +41,7 @@ jobs:
             tests
             hooks
             build
+            deps
           requireScope: false
           subjectPattern: ^[a-z].*$
           subjectPatternError: |
