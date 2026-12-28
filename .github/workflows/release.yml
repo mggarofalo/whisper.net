@@ -22,13 +22,13 @@ jobs:
     # Windows is required: the WPF Presentation project targets net10.0-windows, and packaging is win-x64.
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           # MinVer needs full history and tags to derive the version from the pushed tag.
           fetch-depth: 0
 
       - name: Setup .NET
-        uses: actions/setup-dotnet@v4
+        uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9 # v4
         with:
           dotnet-version: ${{ env.DOTNET_VERSION }}
 
@@ -57,7 +57,7 @@ jobs:
           VELOPACK_SIGN_PASSWORD: ${{ secrets.VELOPACK_SIGN_PASSWORD }}
 
       - name: Publish GitHub Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@3bb12739c298aeb8a4eeaf626c5b8d85266b0e65 # v2
         with:
           # The installer, the update package, and the release feed — the assets the in-app updater reads.
           files: |
